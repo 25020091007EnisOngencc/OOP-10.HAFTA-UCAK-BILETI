@@ -1,5 +1,7 @@
 # ✈️ OOP-10.HAFTA-UCAK-BILETI
 
+---
+
 **İstiklal Bilim ve Teknoloji Üniversitesi — Yazılım Mühendisliği**  
 *Nesne Yönelimli Programlama (OOP) — 10. Hafta Uygulama Projesi*
 
